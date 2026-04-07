@@ -72,8 +72,6 @@ For the matrix addition kernel:
 
 ---
 
-## Notes
-- This environment currently does not have `nvcc` installed, so compilation and execution must be performed on a CUDA-capable machine with the NVIDIA CUDA toolkit.
-- The code is ready to run once the CUDA toolkit is available locally.
+
 
 
