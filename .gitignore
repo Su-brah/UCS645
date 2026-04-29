@@ -1,0 +1,140 @@
+# General
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Editor and IDE
+.vscode/
+*.code-workspace
+
+# Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# CMake / build
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+install_manifest.txt
+Testing/
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.app
+
+# LaTeX intermediate files
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.xdv
+*.pdfsync
+
+# BibTeX
+*.blg
+
+# Build artifacts (pdfs, dvi) - optional: uncomment if you don't want to track generated PDFs
+#*.pdf
+#*.dvi
+
+# Results / temporary data (optional)
+#/results/
+
+# Misc
+*.lock
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.toc
+*.out
+
+# Compiled binaries
+*.bin
+imga
+imga.exe
+Release/
+x64/
+
+# Generated results (optional - keep if you want to version control experiments)
+# results/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Visual Studio files (Windows)
+*.vcxproj.filters
+*.sln
